@@ -1,0 +1,28 @@
+# 🛰️ Satellite Image Classification using CNN
+
+This project classifies satellite images into categories like **forest**, **water**, **urban**, and **desert** using a Convolutional Neural Network (CNN) built with **TensorFlow** and **Keras**.
+
+## 🚀 Features
+- Custom preprocessing (denoising + contrast enhancement)
+- CNN model for land classification
+- Visualization of predictions and accuracy
+- Achieved ~94% accuracy on test data
+
+## 🧠 Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- Matplotlib
+
+## 📂 Dataset
+The dataset is divided into `train/` and `test/` folders, each containing subfolders for classes.
+
+## 📊 Results
+Accuracy: **94%**  
+Loss: **0.12**  
+
+---
+
+### 👨‍💻 Contributors
+- Vishal Singh (2330793)  
+- Mayank Kumar (2330743)
